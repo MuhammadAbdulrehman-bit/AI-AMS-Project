@@ -4,6 +4,8 @@ A static, front-end-only demo of an AI-Enabled Appointment Management System (AI
 
 > **This is a UI demo, not a working system.** There is no backend, no database, and no AI model in this repo. All data (branches, slots, queue, KPIs, charts) is hardcoded in the pages, nothing is saved between pages or visits, and the "AI agents" described on the landing page are concept copy, not implemented features. It is built to show the intended experience.
 
+![AI-AMS landing page (static mock UI)](docs/screenshot.svg)
+
 ## Pages
 
 | File | What it shows |
